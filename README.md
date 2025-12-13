@@ -1,7 +1,7 @@
 # 👋 Hello! I'm **Om More**
 
 🎓 *Diploma Student in Computer Engineering (3rd Year)*  
-💼 *Intern at Softwill Technologies*  
+💼 *Had completed internship at Softwill Technologies and Growave Solutions*  
 🚀 Passionate about building scalable web applications & becoming a *Full-Stack Developer*
 
 ---
