@@ -1,7 +1,8 @@
 # 👋 Hello! I'm **Om More**
 
-🎓 *Diploma Student in Computer Engineering (3rd Year)*  
-💼 *Had completed internship at Softwill Technologies and Growave Solutions*  
+🏫 *Studying Computer Engineering at International Institute of Information Technology
+🎓 *Completed Diploma in Computer Engineering from Jaihind Polytechnic, kuran*  
+💼 *Had completed internship at Softwill Technologies (Full stack developement using java) and Growave Solutions(AI and ML)*  
 🚀 Passionate about building scalable web applications & becoming a *Full-Stack Developer*
 
 ---
@@ -49,7 +50,7 @@
 ## ⚽ Interests
 
 Outside coding, I enjoy:
-- 🎮 Gaming
+- 📚 Reading
 - ⚽ Playing football
 - 🏋️‍♂️ Working out in the gym & weightlifting
 
