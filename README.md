@@ -2,7 +2,7 @@
 
 🏫 *Studying Computer Engineering at International Institute of Information Technology
 🎓 *Completed Diploma in Computer Engineering from Jaihind Polytechnic, kuran*  
-💼 *Had completed internship at Softwill Technologies (Full stack developement using java) and Growave Solutions(AI and ML)*  
+💼 *Had completed internship at Softwill Technologies (Full stack developement using java) and Groowave Solutions(AI and ML)*  
 🚀 Passionate about building scalable web applications & becoming a *Full-Stack Developer*
 
 ---
